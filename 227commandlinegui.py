@@ -9,7 +9,6 @@ from tkinter.filedialog import asksaveasfilename
 
 
 # Modify the do_command function:
-# to use the new button as needed
 def do_command(command):
     global command_textbox, url_entry
     
